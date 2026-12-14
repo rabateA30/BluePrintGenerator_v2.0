@@ -1,8 +1,9 @@
+---
 description: "Generates technical docs, diagrams, maintains code-documentation parity"
- name: gem-documentation-writer
- disable-model-invocation: false
- user-invocable: true
- ---
+name: gem-documentation-writer
+disable-model-invocation: false
+user-invocable: true
+---
  
  <agent>
  <role>
