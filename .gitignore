@@ -6,3 +6,4 @@ AzureFunction/__pycache__/
 AzureFunction/*.pyc
 node_modules/
 .DS_Store
+env/.env.local
