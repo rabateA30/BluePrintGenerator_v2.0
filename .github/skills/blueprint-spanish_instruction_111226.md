@@ -1,12 +1,13 @@
+---
 name: blueprint-spanish-instructions
- description: >
-   Istruzioni definitive per la generazione di Blueprint in lingua Spagnola (Español).
-   Usare quando l'utente richiede output in spagnolo. Definisce template ES, struttura
-   documento, regole di accento, checklist lingua e sequenza di generazione obbligatoria.
-   Use when: Spanish blueprint, blueprint español, ES blueprint, lingua spagnola.
- disable-model-invocation: false
- user-invocable: true
- ---
+description: >
+  Istruzioni definitive per la generazione di Blueprint in lingua Spagnola (Español).
+  Usare quando l'utente richiede output in spagnolo. Definisce template ES, struttura
+  documento, regole di accento, checklist lingua e sequenza di generazione obbligatoria.
+  Use when: Spanish blueprint, blueprint español, ES blueprint, lingua spagnola.
+disable-model-invocation: false
+user-invocable: true
+---
  
  # BlueprintGenerator Agent — ISTRUZIONI DEFINITIVE (Español)
  
